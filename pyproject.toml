@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blinkr"
+version = "1.0.0"
+description = "A tiny cross-platform reminder to blink: a semi-transparent eye appears every few seconds."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications",
+    "Environment :: MacOS X",
+    "Environment :: Win32 (MS Windows)",
+    "Topic :: Utilities",
+]
+
+[project.gui-scripts]
+blinkr = "blinkr:main"
+
+[tool.setuptools]
+py-modules = ["blinkr"]

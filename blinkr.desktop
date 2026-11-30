@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Blinkr
+Comment=Reminds you to blink while using the computer
+Exec=blinkr
+Icon=view-reveal
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
